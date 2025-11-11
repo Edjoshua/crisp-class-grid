@@ -57,6 +57,16 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        event: {
+          blue: "hsl(var(--event-blue))",
+          "blue-foreground": "hsl(var(--event-blue-foreground))",
+          green: "hsl(var(--event-green))",
+          "green-foreground": "hsl(var(--event-green-foreground))",
+          orange: "hsl(var(--event-orange))",
+          "orange-foreground": "hsl(var(--event-orange-foreground))",
+          purple: "hsl(var(--event-purple))",
+          "purple-foreground": "hsl(var(--event-purple-foreground))",
+        },
       },
       borderRadius: {
         lg: "var(--radius)",
